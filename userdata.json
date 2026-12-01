@@ -50,6 +50,14 @@
         "expirydate": "15-10-2027",
         "Allowoffline": false
     },
+    
+    {
+        "device_id": "3f0e9d4427a13cc6",
+        "username": "user8",
+        "password": "Naair",
+        "expirydate": "15-10-2027",
+        "Allowoffline": false
+    },
       {
         "device_id": "e01c8308bc0f0834",
         "username": "Shubham",
