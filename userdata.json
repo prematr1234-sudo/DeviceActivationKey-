@@ -62,6 +62,14 @@
         "username": "Buddy",
         "password": "Buddy1",
         "expirydate": "05-01-2027",
+    },       
+    {
+        "device_id": "f35c3cfd6eeacd84",
+        "username": "user10",
+        "password": "MT4fx",
+        "expirydate": "15-10-2027",
+        "Allowoffline": false
+    },
         "Allowoffline": false
     },
 
