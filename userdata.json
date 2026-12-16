@@ -27,6 +27,7 @@
         "expirydate": "15-06-2027",
         "Allowoffline": false
     },
+    
     {
         "device_id": "fb4cae25cb706223",
         "username": "Exness",
@@ -76,6 +77,13 @@
         "username": "User10",
         "password": "MT4fx",
         "expirydate": "15-10-2027",
+        "Allowoffline": false
+    },
+    {
+        "device_id": "fb4cae25cb706223",
+        "username": "Exness",
+        "key": "Clone123",
+        "expirydate": "18-12-2026",
         "Allowoffline": false
     },
 
